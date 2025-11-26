@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umang Shah | Consultant & Software Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #0f172a; /* Deep Navy - Professional */
+            --accent: #2563eb; /* Corporate Blue */
+            --light: #f8fafc;
+            --text: #334155;
+            --border: #e2e8f0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: var(--text); line-height: 1.6; background-color: var(--light); }
+        
+        /* Typography */
+        h1, h2, h3 { color: var(--primary); }
+        h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: -1px; }
+        h2 { font-size: 1.8rem; margin-bottom: 20px; border-left: 5px solid var(--accent); padding-left: 15px; }
+        
+        /* Layout */
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+        section { margin-bottom: 60px; padding-top: 20px; }
+
+        /* Header / Hero */
+        header { background: #fff; padding: 60px 0; border-bottom: 1px solid var(--border); text-align: center; }
+        .hero-subtitle { font-size: 1.2rem; color: #64748b; margin-bottom: 20px; }
+        .contact-bar { margin-top: 20px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .btn { 
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 10px 20px; background: var(--primary); color: #fff; 
+            text-decoration: none; border-radius: 6px; font-weight: 500; transition: 0.2s; 
+        }
+        .btn:hover { background: var(--accent); transform: translateY(-2px); }
+        .btn-outline { background: transparent; border: 2px solid var(--primary); color: var(--primary); }
+        .btn-outline:hover { background: var(--primary); color: #fff; }
+
+        /* Skills Section - Split for Consultant Role */
+        .skills-container { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .skill-group h3 { font-size: 1.1rem; margin-bottom: 15px; color: #64748b; text-transform: uppercase; letter-spacing: 1px; }
+        .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+        .tag { background: #fff; border: 1px solid var(--border); padding: 8px 15px; border-radius: 50px; font-size: 0.9rem; font-weight: 500; color: var(--primary); box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+        .tag.highlight { border-color: var(--accent); color: var(--accent); background: #eff6ff; }
+
+        /* Experience Cards */
+        .job-card { background: #fff; padding: 30px; border-radius: 12px; border: 1px solid var(--border); margin-bottom: 20px; transition: transform 0.2s; }
+        .job-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .job-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; flex-wrap: wrap; }
+        .job-title { font-weight: 700; font-size: 1.2rem; color: var(--accent); }
+        .job-company { font-weight: 600; }
+        .job-date { color: #94a3b8; font-size: 0.9rem; }
+        .job-details li { margin-bottom: 8px; list-style-position: inside; }
+
+        /* Projects */
+        .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .project-card { background: #fff; padding: 25px; border-radius: 10px; border: 1px solid var(--border); }
+        
+        /* Footer */
+        footer { text-align: center; padding: 40px; color: #94a3b8; font-size: 0.9rem; border-top: 1px solid var(--border); margin-top: 60px; }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .skills-container { grid-template-columns: 1fr; }
+            .job-header { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Umang Shah</h1>
+            <p class="hero-subtitle">Consultant & Software Engineer | Data Solutions & Strategy</p>
+            <p style="max-width: 600px; margin: 0 auto; color: #475569;">
+                Bridging the gap between technical execution and business strategy. Expert in building scalable data pipelines (SQL/Python) and driving stakeholder alignment for enterprise delivery.
+            </p>
+            <div class="contact-bar">
+                <a href="resume.pdf" class="btn"><i class="fas fa-download"></i> Download Resume</a>
+                <a href="mailto:umangshah3201@gmail.com" class="btn btn-outline"><i class="fas fa-envelope"></i> Email Me</a>
+                <a href="https://linkedin.com/in/umangshah15" class="btn btn-outline"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section id="skills">
+            <h2>Core Competencies</h2>
+            <div class="skills-container">
+                <div class="skill-group">
+                    <h3>Technical Expertise</h3>
+                    <div class="tags">
+                        <span class="tag highlight">SQL Server</span>
+                        <span class="tag highlight">Python</span>
+                        <span class="tag">Power BI & Tableau</span>
+                        <span class="tag">ETL / SSIS</span>
+                        <span class="tag">CI/CD & DevOps</span>
+                        <span class="tag">Azure Cloud</span>
+                        <span class="tag">API Integration</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Consulting & Delivery</h3>
+                    <div class="tags">
+                        <span class="tag highlight">Client Engagement</span>
+                        <span class="tag highlight">Stakeholder Alignment</span>
+                        <span class="tag">Requirements Analysis</span>
+                        <span class="tag">Business Process Improvement</span>
+                        <span class="tag">Agile Methodologies</span>
+                        <span class="tag">Technical Documentation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Professional Experience</h2>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Software Engineer</div>
+                        <div class="job-company">Tata Consultancy Services (Dallas, TX)</div>
+                    </div>
+                    <div class="job-date">July 2021 – Present</div>
+                </div>
+                <ul class="job-details">
+                    <li>Partner with cross-functional client teams to gather requirements and design enterprise-level data solutions, ensuring 100% stakeholder alignment[cite: 19].</li>
+                    <li>Optimized SQL Server performance and automated ETL workflows, improving data accuracy by <strong>25%</strong> and reducing reporting turnaround by <strong>20%</strong>[cite: 20].</li>
+                    <li>Designed and automated 50+ SQL stored procedures and Python scripts, cutting manual workloads by <strong>50%</strong>[cite: 21].</li>
+                    <li>Built CI/CD pipelines, reducing deployment downtime by <strong>40%</strong> and ensuring 99.9% system reliability[cite: 22].</li>
+                </ul>
+            </div>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Graduate Research Assistant</div>
+                        <div class="job-company">New York Institute of Technology (NY)</div>
+                    </div>
+                    <div class="job-date">March 2020 – May 2021</div>
+                </div>
+                <ul class="job-details">
+                    <li>Developed automated data extraction tools in Python, reducing manual effort by <strong>60%</strong> and expediting analysis cycles[cite: 26].</li>
+                    <li>Optimized SQL databases for 10,000+ academic records, improving data accuracy by <strong>40%</strong>[cite: 27].</li>
+                    <li>Created interactive Power BI dashboards to communicate analytical findings to non-technical stakeholders[cite: 28].</li>
+                </ul>
+            </div>
+
+            <div class="job-card">
+                <div class="job-header">
+                    <div>
+                        <div class="job-title">Software Developer Intern</div>
+                        <div class="job-company">Technoinc AI Services LLP (India)</div>
+                    </div>
+                    <div class="job-date">May 2019 – Aug 2019</div>
+                </div>
+                <ul class="job-details">
+                    <li>Partnered with clients to deliver web-based solutions using .NET and JavaScript, improving system responsiveness by 25%[cite: 32].</li>
+                    <li>Supported integration of emerging AI and IoT technologies to enhance scalability[cite: 33].</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="job-title" style="font-size: 1.1rem; margin-bottom: 10px;">Smart Electronic Road Condition System</div>
+                    <p style="margin-bottom: 15px;">Designed an IoT and AI-based system to detect potholes and rough roads using real-time sensor data.</p>
+                    <ul class="job-details">
+                        <li>Achieved <strong>90% classification accuracy</strong> using Support Vector Machine (SVM) modeling[cite: 39].</li>
+                        <li>Built a PHP-based backend for administrative monitoring and real-time user data management[cite: 38].</li>
+                        <li>Reduced system response time by 25% through optimized backend architecture[cite: 38].</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                <div class="job-card" style="padding: 20px;">
+                    <div class="job-title">Master of Science, Computer Science</div>
+                    <div>New York Institute of Technology, USA</div>
+                    <div style="margin-top: 5px; color: #64748b;">May 2021 | <strong>GPA: 3.70/4.00</strong> [cite: 8, 9]</div>
+                </div>
+                <div class="job-card" style="padding: 20px;">
+                    <div class="job-title">Bachelor of Engineering, Computer Engineering</div>
+                    <div>Gujarat Technological University, India</div>
+                    <div style="margin-top: 5px; color: #64748b;">May 2019 | GPA: 3.24/4.00 [cite: 10, 11]</div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Umang Shah. Built with HTML/CSS.</p>
+    </footer>
+
+</body>
+</html>
