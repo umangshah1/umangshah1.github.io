@@ -276,7 +276,6 @@ strong { color: var(--primary); font-weight: 600; }
 }
 
 
-/* Relocation Animation Container */
 /* -----------------------------
    RELOCATION ORBIT ANIMATION 
    ----------------------------- */
@@ -309,23 +308,18 @@ strong { color: var(--primary); font-weight: 600; }
     font-size: 0.85rem;
     
     /* THE MAGIC: Define the oval path */
-    /* This path draws a loop around the center area */
     offset-path: path('M 10,25 C 10,0 130,0 130,25 C 130,50 10,50 10,25');
     
     /* Make the plane follow the path and face forward */
-    offset-rotate: auto 45deg; /* Adjust 45deg to align plane nose */
+    offset-rotate: auto 45deg; 
     
     /* The Loop Animation */
     animation: orbitFly 4s linear infinite;
 }
 
 @keyframes orbitFly {
-    0% {
-        offset-distance: 0%;
-    }
-    100% {
-        offset-distance: 100%;
-    }
+    0% { offset-distance: 0%; }
+    100% { offset-distance: 100%; }
 }
 
 /* Hover Effect: Speed up the plane! */
